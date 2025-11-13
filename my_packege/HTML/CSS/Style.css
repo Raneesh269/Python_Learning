@@ -1,0 +1,103 @@
+*{
+    margin:0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+nav{
+    display: flex;
+    background-color: rgba(70, 122, 233, 0.809);
+    justify-content: space-between;
+    padding: 0px 10px;
+    align-items: center;
+}
+
+nav .nav-links{
+    display: flex;
+    list-style: none;
+    gap:50px
+}
+
+.nav-links li{
+    padding: 10px;
+
+}
+
+.nav-links li:hover{
+    padding: 10px;
+    background-color: aliceblue;
+    color: black;
+    border-radius: 7px;
+
+}
+.nav-links li a{
+    text-decoration: none;
+    font-weight: bold;
+}
+.nav-links li a:hover{
+    color: black;
+
+}
+
+nav .logo a{
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+    color: aliceblue;
+}
+
+.login-page{
+    background-image: url('../bgd/pixel.jpg');
+    min-height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.login-form{
+    border: solid 2px black;
+    width: 350px;
+    padding: 30px 40px;
+    border-radius: 5px;
+    backdrop-filter: blur(3px);
+}
+
+
+.login-form h1{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.login-form .form-input{
+    margin: 20px 0px;
+    display:flex;
+}
+
+.form-input i{
+    position: relative;
+    right:25px
+}
+
+.login-form .form-input input{
+    padding: 7px;
+    width: 100%;
+    border-radius: 6px;
+}
+.btn{
+    background-color: rgb(42, 193, 178);
+    padding: 5px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.log:hover{
+    background-color: rgb(83, 195, 83);
+}
+.reset:hover{
+    background-color: rgb(227, 28, 28);
+}

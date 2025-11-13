@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="register.html">Register</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+    <div>
+        <h1>Register</h1>
+        <form>
+            <label>Full name</label>
+            <input type="text" name="full_name">
+            <br><br>
+            <label>E-mail</label>
+            <input type="email" name="email">
+            <br><br>
+            <label>Age</label>
+            <input type="number" name="age" min="18" max="40">
+            <br><br>
+            <label>Date of birth</label>
+            <input type="date" name="dob">
+            <br><br>
+            <label>Gender</label>
+
+            <input type="radio" name="gender">
+            <label>Male</label>
+            <input type="radio" name="gender">
+            <label>Female</label>
+
+            <br><br>
+            <label>District</label>
+         
+            <select name="district">
+                <option value="Ernakulam">Ernakulam</option>
+                <option value="Kottayam">Kottayam</option>
+                <option value="Thrissur">Thrissur</option>
+                <option value="Kannur">Kannur</option>
+            </select>
+            <br><br>
+            <label>Upload your picture</label>
+            <input type="file" name="photo">
+            <br><br>
+            <label>Language known</label>
+            <input type="checkbox" name="english" value="ENG">
+            <label>English</label>
+            <input type="checkbox" name="malayalam" value="ML">
+            <label>Malayalam</label>
+            <input type="checkbox" name="Hindi" value="HN">
+            <label>Hindi</label>
+            <br><br>
+            <!-- <input type="submit" value="Register"> -->
+            <button type="submit">Register</button> 
+            <button type="reset">Clear</button>
+        </form>
+    </div>
+</body>
+</html>
